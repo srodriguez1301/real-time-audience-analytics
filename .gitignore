@@ -1,0 +1,28 @@
+# Runtime data and private recordings
+vistos_anuncios.json
+*.local.json
+.env
+.env.*
+media/
+recordings/
+*.mp4
+*.avi
+*.gif
+# Model weights, generated engines and platform-specific plugins
+ssd/*.pb
+ssd/*.pbtxt
+ssd/*.uff
+ssd/*.bin
+ssd/*.engine
+ssd/*.plan
+ssd/*.so*
+# Development artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+*.zip
+*.pdf
+*.pptx
