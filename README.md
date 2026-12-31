@@ -66,7 +66,7 @@ The supplied project contains four snapshots of the USB-camera implementation. T
 
 ## Academic context and attribution
 
-This is a team laboratory project completed during the Computer Engineering degree at the University of Castilla-La Mancha (UCLM), academic year 2025–2026. Sandra Rodríguez participated in the project as one of four team members. The feature descriptions above refer to the team's implementation, not a claim that one person wrote every component.
+This is a team laboratory project completed during the Computer Engineering degree at the University of Castilla-La Mancha (UCLM), academic year 2025–2026. I participated in the project as one of four team members. The feature descriptions above refer to the team's implementation, not a claim that one person wrote every component.
 
 The team adapted existing work. Original references:
 
